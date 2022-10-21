@@ -5,3 +5,5 @@ Here are a few videos showcasing the progress of the project:
 
 [Video 2](https://user-images.githubusercontent.com/92752125/194502071-c32f881e-c56b-445a-80b1-3635fdee4c54.mp4)
 
+[Prototype Video](https://www.youtube.com/watch?v=cMAmsINMSFg)
+
