@@ -3,7 +3,8 @@ Assets Needed:
 * Popscicle sticks
 * Table
 
-Assets Used:
+Assets Used:  
+
 *Modeled by Rhona Filgueras*
 
 
