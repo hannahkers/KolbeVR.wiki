@@ -1,9 +1,9 @@
-Assets Needed:
+## Assets Needed:
 * Building blocks
 * Popscicle sticks
 * Table
 
-Assets Used:  
+## Assets Used:  
 
 *Modeled by Rhona Filgueras*
 
