@@ -1,1 +1,2 @@
-![image](https://user-images.githubusercontent.com/92752125/198502680-6e61d329-2aab-4f6c-85f1-9d0eb879e487.png)
+![image](https://user-images.githubusercontent.com/92752125/198502680-6e61d329-2aab-4f6c-85f1-9d0eb879e487.png)  
+This week the new assets were added into the scene with box colliders and given scripts so the player can handle them as they did the place holder objects.
