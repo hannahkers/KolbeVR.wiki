@@ -6,4 +6,6 @@ Glop Shop is an exercise designed by Kathy Kolbe that helps people understand co
 
 This VR project is made to replicate the exercise.
 
+Check out the [itch.io](https://hannahkers.itch.io/glop-shop-vr)
+
 
