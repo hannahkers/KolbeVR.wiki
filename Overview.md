@@ -7,8 +7,8 @@ Colorful candy shop setting so the players aren't motivated by fear.
 
 ## Puzzle Concepts
 * Code Lock Puzzle: different ways to solve for different conative styles​
- ** Search room for numbers​
- ** Solve Math Equation​
+ * * Search room for numbers​
+ * * Solve Math Equation​
 * Blind Puzzle: 1 player guides another through a maze/block ​
 * Slide Puzzle
 
